@@ -2,8 +2,8 @@
 name = "sigmaos_networkmanager_applet"
 version = "0.1.0"
 edition = "2021"
-license = "MIT"
-description = "SigmaOS networkmanager-applet component inspired by Linux Mint / Omarchy / Arch Linux."
+license = "GPL-3.0-or-later"
+description = "SigmaOS networkmanager-applet component SigmaOS-native component"
 
 [dependencies]
 
