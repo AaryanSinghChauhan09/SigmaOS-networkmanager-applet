@@ -1,6 +1,6 @@
 ---
 name: sigmaos-networkmanager-applet-maintenance
-description: Maintain SigmaOS-networkmanager-applet (system): SigmaOS SigmaOS-networkmanager-applet component
+description: "Maintain SigmaOS-networkmanager-applet (system): SigmaOS SigmaOS-networkmanager-applet component"
 ---
 
 # SigmaOS-networkmanager-applet Maintenance & Parity Skill
