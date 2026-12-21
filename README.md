@@ -6,6 +6,12 @@
 - **Tests:** `tests/` present
 - **Provides:** `component`
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-network-config`
+
+Generated scaffold stub; working implementation already exists in SigmaOS-network-config. Repo archived (reversible via unarchive).
+
 ## CLI
 
 ```
