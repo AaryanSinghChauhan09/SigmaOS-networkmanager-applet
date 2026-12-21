@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS SigmaOS-networkmanager-applet component
+- **Description:** sigmaos-networkmanager-applet — registry CLI with persistent key/value store
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-networkmanager-applet` · Version `0.1.0` · Kind `component` · Category `Components`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
