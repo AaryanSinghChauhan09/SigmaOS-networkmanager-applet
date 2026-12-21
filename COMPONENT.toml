@@ -7,7 +7,7 @@ description = "sigmaos-networkmanager-applet — registry CLI with persistent ke
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-networkmanager-applet"]
 depends_on = []
 
 [maturity]
