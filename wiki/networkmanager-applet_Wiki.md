@@ -4,7 +4,7 @@ sigmaos-networkmanager-applet — registry CLI with persistent key/value store
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-networkmanager-applet`
 - **Maturity:** Implemented
 - **Language:** rust
 
