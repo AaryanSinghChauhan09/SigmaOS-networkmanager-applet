@@ -1,6 +1,6 @@
 # SigmaOS-networkmanager-applet
 
-- **Description:** sigmaos-networkmanager-applet — registry CLI with persistent key/value store
+- **Description:** Registry CLI with persistent key/value store
 - **Language:** rust · **Maturity:** Consolidated
 - **Implementation:** Rust crate — 2 source file(s), ~326 non-empty LOC
 - **Tests:** `tests/` present

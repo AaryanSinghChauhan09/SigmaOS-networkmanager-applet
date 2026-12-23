@@ -3,7 +3,7 @@ name = "SigmaOS-networkmanager-applet"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "sigmaos-networkmanager-applet — registry CLI with persistent key/value store"
+description = "Registry CLI with persistent key/value store"
 license = "GPL-3.0-or-later"
 upstream = []
 

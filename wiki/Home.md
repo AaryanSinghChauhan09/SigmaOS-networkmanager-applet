@@ -1,10 +1,10 @@
 # SigmaOS-networkmanager-applet
 
-sigmaos-networkmanager-applet — registry CLI with persistent key/value store.
+Registry CLI with persistent key/value store.
 
 ## Overview
 
-`SigmaOS-networkmanager-applet` — sigmaos-networkmanager-applet — registry CLI with persistent key/value store. It follows the fleet-wide
+`SigmaOS-networkmanager-applet` — Registry CLI with persistent key/value store. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

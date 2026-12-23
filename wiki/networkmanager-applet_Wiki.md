@@ -1,6 +1,6 @@
 # SigmaOS-networkmanager-applet Component Wiki
 
-sigmaos-networkmanager-applet — registry CLI with persistent key/value store
+Registry CLI with persistent key/value store
 
 ## Component contract
 
